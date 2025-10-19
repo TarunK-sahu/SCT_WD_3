@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Quiz Game</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="quiz-container" id="quiz">
+    <div class="header">
+      <div class="level-info">Level <span id="level">1</span>/5</div>
+      <div class="timer">Time: <span id="timer">15</span>s</div>
+    </div>
+    <div class="q-num">Q<span id="qNum">1</span>/10</div>
+    <div class="question" id="question">Question text</div>
+
+    <div class="options" id="options"></div>
+
+    <button class="hint-btn" id="hintBtn">Hint</button>
+    <div class="hint-text" id="hintText"></div>
+
+    <button class="next-btn" id="nextBtn">Next</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
